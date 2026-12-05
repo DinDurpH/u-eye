@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://un52ibh1a0qs"]
+
+[sub_resource type="TileSet" id="TileSet_0h7n0"]
+
+[node name="Node2D" type="Node2D" unique_id=300261599]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=689035447]
+tile_set = SubResource("TileSet_0h7n0")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1386680945]
